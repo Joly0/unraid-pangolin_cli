@@ -2,11 +2,11 @@
 <!DOCTYPE PLUGIN [
   <!ENTITY name       "pangolin_cli">
   <!ENTITY author     "Joly0">
-  <!ENTITY version    "2026.11.04">
-  <!ENTITY cliVersion "0.20.0">
+  <!ENTITY version    "2026.12.08">
+  <!ENTITY cliVersion "0.24.0">
   <!ENTITY gitURL     "https://github.com/&author;/unraid-&name;/raw/main">
   <!ENTITY pluginURL  "&gitURL;/&name;.plg">
-  <!ENTITY md5        "1c27552327751af0a5be76582a2aeb15">
+  <!ENTITY md5        "27f9ad4063bb8b4fb2d6f66fa569c8c3">
   <!ENTITY binURL     "https://github.com/fosrl/cli/releases/download/&cliVersion;/pangolin-cli_linux_amd64">
   <!ENTITY plugin     "/boot/config/plugins/&name;">
   <!ENTITY emhttp     "/usr/local/emhttp/plugins/&name;">
@@ -26,6 +26,34 @@
 <PLUGIN name="&name;" author="&author;" version="&version;" pluginURL="&pluginURL;" min="7.0.0" launch="Settings/PangolinCLI" icon="pangolin_cli.png" support="https://forums.unraid.net/topic/199839-plugin-pangolin-cli/">
 
 <CHANGES>
+
+###2026.12.08
+- Updated Pangolin CLI to 0.24.0. Changes from the Pangolin CLI:
+  - CLI 0.21.0:
+    - Linux GUI companion mode
+  - CLI 0.22.0:
+    - Add per-organization settings storage so each organization can optionally apply its own set of settings
+    - Add the ability to set and enforce settings for specific organizations from the Pangolin server
+    - Fix key presses sometimes not caught on login prompt
+    - Fix enabling telemetry not working
+    - Fix auto update to be based on the cli version
+    - Fix run the Windows machine client through up client command
+    - Fix include `NEWT_SYSTEM_SUBSTRATE` to the container to prevent updates inside containers
+  - CLI 0.23.0:
+    - Add companion mode support for macOS
+  - CLI 0.24.0:
+    - Add support for manual auth to use SSH hostname config
+    - Add support for restart and disconnect commands from the server
+    - Add support for DNS blocklists from the server
+    - Add support for local CA injection for placeholder page when DNS blocking
+    - Add logging for all DNS queries
+    - Add support for scraping blueprints out of K8S annotations
+    - Add support for CIDR alises
+    - Fix overlapping resource port restrictions by merging them
+    - Fix large Docker container lists not working in Pangolin UI
+    - Improve DNS looking on nodes for thousands of sites
+    - Improve use route socket instead of subprocess commands on MacOS
+    - Improve performance for thousands of concurrent site connections
 
 ###2026.11.04
 - Updated Pangolin CLI to 0.20.0. Changes from the Pangolin CLI:
