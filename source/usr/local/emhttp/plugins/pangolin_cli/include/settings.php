@@ -21,7 +21,7 @@ $docroot ??= ($_SERVER['DOCUMENT_ROOT'] ?: '/usr/local/emhttp');
 require_once "$docroot/plugins/$plugin/include/log.php";
 
 $installed = is_file($bin);
-$cliVer    = $installed ? trim(shell_exec("$bin version 2>/dev/null | head -n1")) : _("not installed");
+$cliVer    = $installed ? trim(shell_exec("$bin version 2>/dev/null | grep -m1 -E '^v?[0-9]+\\.[0-9]+'")) : _("not installed");
 $running   = trim(shell_exec("$rc status 2>/dev/null | tail -n1")) == "running";
 /* A running process is not a working tunnel (e.g. wrong secret keeps the
  * client retrying), so ask the client itself. "status client --json" prints

@@ -152,7 +152,7 @@ if [ "$NEED_DOWNLOAD" = "1" ]; then
   fi
 fi
 install -D -m 0755 "&binPersist;" "&binTarget;"
-echo "Pangolin CLI installed: $("&binTarget;" version 2>/dev/null | head -n1)"
+echo "Pangolin CLI installed: $("&binTarget;" version 2>/dev/null | grep -m1 -E '^v?[0-9]+\.[0-9]+')"
 </INLINE>
 </FILE>
 
