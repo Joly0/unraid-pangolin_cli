@@ -2,11 +2,11 @@
 <!DOCTYPE PLUGIN [
   <!ENTITY name       "pangolin_cli">
   <!ENTITY author     "Joly0">
-  <!ENTITY version    "2026.12.08">
-  <!ENTITY cliVersion "0.24.0">
+  <!ENTITY version    "2026.12.09">
+  <!ENTITY cliVersion "0.24.1">
   <!ENTITY gitURL     "https://github.com/&author;/unraid-&name;/raw/main">
   <!ENTITY pluginURL  "&gitURL;/&name;.plg">
-  <!ENTITY md5        "27f9ad4063bb8b4fb2d6f66fa569c8c3">
+  <!ENTITY md5        "8c800c2492152abb17d8bdcaf65583ca">
   <!ENTITY binURL     "https://github.com/fosrl/cli/releases/download/&cliVersion;/pangolin-cli_linux_amd64">
   <!ENTITY plugin     "/boot/config/plugins/&name;">
   <!ENTITY emhttp     "/usr/local/emhttp/plugins/&name;">
@@ -26,6 +26,11 @@
 <PLUGIN name="&name;" author="&author;" version="&version;" pluginURL="&pluginURL;" min="7.0.0" launch="Settings/PangolinCLI" icon="pangolin_cli.png" support="https://forums.unraid.net/topic/199839-plugin-pangolin-cli/">
 
 <CHANGES>
+
+###2026.12.09
+- Updated Pangolin CLI to 0.24.1. Changes from the Pangolin CLI:
+  - Add support for env vars in all blueprints including annotations
+  - Add support for restricting k8s namespace with `KUBERNETES_NAMESPACE` and `--kubernetes-namespace`
 
 ###2026.12.08
 - Updated Pangolin CLI to 0.24.0. Changes from the Pangolin CLI:
