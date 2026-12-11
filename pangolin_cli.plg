@@ -2,11 +2,11 @@
 <!DOCTYPE PLUGIN [
   <!ENTITY name       "pangolin_cli">
   <!ENTITY author     "Joly0">
-  <!ENTITY version    "2026.12.10">
-  <!ENTITY cliVersion "0.24.2">
+  <!ENTITY version    "2026.12.11">
+  <!ENTITY cliVersion "0.24.3">
   <!ENTITY gitURL     "https://github.com/&author;/unraid-&name;/raw/main">
   <!ENTITY pluginURL  "&gitURL;/&name;.plg">
-  <!ENTITY md5        "3cac5ef78a4dfda4415d3d9a5831f365">
+  <!ENTITY md5        "64dc7b1bde6fc3e9cb26bf19917f6ba2">
   <!ENTITY binURL     "https://github.com/fosrl/cli/releases/download/&cliVersion;/pangolin-cli_linux_amd64">
   <!ENTITY plugin     "/boot/config/plugins/&name;">
   <!ENTITY emhttp     "/usr/local/emhttp/plugins/&name;">
@@ -26,6 +26,12 @@
 <PLUGIN name="&name;" author="&author;" version="&version;" pluginURL="&pluginURL;" min="7.0.0" launch="Settings/PangolinCLI" icon="pangolin_cli.png" support="https://forums.unraid.net/topic/199839-plugin-pangolin-cli/">
 
 <CHANGES>
+
+###2026.12.11
+- Updated Pangolin CLI to 0.24.3. Changes from the Pangolin CLI:
+  - Add blueprints let K8S services add index-free targets to a shared resource
+  - Add blueprints allow naming K8S Service targets
+  - Fix keep a K8S service's first target name when it adds a target
 
 ###2026.12.10
 - Updated Pangolin CLI to 0.24.2. Changes from the Pangolin CLI:
